@@ -1,0 +1,9 @@
+idf_component_register(
+    SRCS 
+        "main.c"
+        "web.c"
+        "log.c"
+        "console.c"
+    INCLUDE_DIRS 
+        "."
+)
